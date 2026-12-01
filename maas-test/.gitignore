@@ -1,0 +1,4 @@
+﻿results/
+__pycache__/
+*.log
+tmp_cfg.json

@@ -1,0 +1,18 @@
+{
+  "data": [
+    {
+      "context": "Zephyr Logistics operates 42 electric vans in Novaburg. Van 7 carries a TEAL manifest. Van 12 carries a CORAL manifest. All vans charge overnight at depot B.",
+      "prompt": "What color manifest does van 12 carry?",
+      "expected": "CORAL",
+      "category": "rag",
+      "tier": "short"
+    },
+    {
+      "context": "<在此粘贴长文档，500-8000 token ...>",
+      "prompt": "根据上文回答：文档的三个主要结论是什么？",
+      "expected": "结论一/二/三",
+      "category": "rag",
+      "tier": "long"
+    }
+  ]
+}

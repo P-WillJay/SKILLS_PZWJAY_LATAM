@@ -1,0 +1,4 @@
+{"messages": [{"role": "user", "content": "用一句话解释为什么天空是蓝色的。"}, {"role": "assistant", "content": "瑞利散射使短波长的蓝光在空气中散射得比红光更强，所以天空看起来是蓝色的。"}, {"role": "user", "content": "那晚霞为什么是红色的？"}], "expected": "晚霞红色是因为阳光斜射时穿过更厚的大气层，蓝光被散射殆尽，剩下红光。", "category": "chatbot", "tier": "short"}
+{"messages": [{"role": "user", "content": "Summarize the following: The Industrial Revolution began in Britain in the late 18th century..."}], "expected": "A brief summary of the passage.", "category": "chatbot", "tier": "medium"}
+{"prompt": "写一段 200 字左右关于咖啡历史的短文。", "expected": "", "category": "chatbot", "tier": "medium"}
+{"prompt": "What is the capital of France?", "expected": "Paris", "category": "chatbot", "tier": "short"}

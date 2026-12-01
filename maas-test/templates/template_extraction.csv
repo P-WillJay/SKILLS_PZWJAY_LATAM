@@ -1,0 +1,4 @@
+prompt,expected,category,tier
+"从这句话中抽取人名和地点：张三在北京大学发表了演讲。","{""person"": ""张三"", ""location"": ""北京大学""}","extraction","short"
+"Extract company and year from: Apple was founded in 1976 by Steve Jobs.","{""company"": ""Apple"", ""year"": 1976}","extraction","short"
+"从以下合同条款中抽取甲方、乙方、金额：本合同由华信科技（甲方）与云启数据（乙方）签订，金额为人民币 120 万元。","{""party_a"": ""华信科技"", ""party_b"": ""云启数据"", ""amount"": ""120万元""}","extraction","short"
